@@ -1,0 +1,8 @@
+*.vcd
+*.out
+*.o
+sim/fir_sim
+sim/soc_sim
+sim/wb_fir_sim
+sim/wb_check
+backups/
